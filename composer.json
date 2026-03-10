@@ -1,0 +1,40 @@
+{
+    "name": "psc-acme/registry-auth",
+    "description": "Package registry-auth for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\RegistryAuth\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "psr/container": "^2.0",
+        "symfony/uid": "^7.0",
+        "carbon/carbon": "^3.0",
+        "laravel/framework": "^11.0",
+        "doctrine/dbal": "^4.0"
+    },
+    "require-dev": {
+        "mockery/mockery": "^1.6",
+        "behat/behat": "^3.14"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
